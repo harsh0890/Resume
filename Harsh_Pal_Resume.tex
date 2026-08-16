@@ -1,0 +1,154 @@
+%-------------------------
+% ATS-optimized Java SDE Resume
+% Author: Harsh Pal
+% Based off of: https://github.com/sb2nov/resume
+% Compile: tectonic Harsh_Pal_Resume.tex
+% License: MIT
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage{times}
+\else
+  \usepackage{fontspec}
+  \setmainfont{Times New Roman}[
+    Ligatures=NoCommon,
+    Kerning=Off
+  ]
+\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\setlist[itemize]{topsep=0pt, itemsep=1pt, parsep=0pt, partopsep=0pt}
+
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-1pt}}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \textbf{#1} \hfill \textbf{\small #2} \\
+    \textit{\small #3} \hfill \textit{\small #4} \\[2pt]
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \textbf{\small #1} \hfill \textbf{\small #2} \\[2pt]
+}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\begin{document}
+
+\begin{center}
+  {\Huge \textbf{Harsh Pal}} \\[3pt]
+  {\large Java Backend Engineer} \\[4pt]
+  \small
+  Navi Mumbai, India $|$
+  +91-9650708321 $|$
+  \href{mailto:harshpal.0890@gmail.com}{harshpal.0890@gmail.com} $|$
+  \href{https://linkedin.com/in/harshpal01}{linkedin.com/in/harshpal01} $|$
+  \href{https://github.com/harsh0890}{github.com/harsh0890}
+\end{center}
+
+\section{Summary}
+\small{
+Software Development Engineer with 2.5+ years of experience building \textbf{Java Spring Boot} microservices, \textbf{REST APIs}, and \textbf{Apache Kafka} event pipelines for high-volume retail systems. Production experience with \textbf{Spring Data JPA}, \textbf{Redis}, \textbf{Oracle}, \textbf{MySQL}, \textbf{Docker}, and \textbf{Kubernetes} on platforms serving \textbf{1 million+} daily orders.
+}
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.0in, label={}]
+  \small{\item{
+    \textbf{Languages:} Java, SQL, Python, JavaScript \\
+    \textbf{Backend:} Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, REST APIs, Microservices, Aspect-Oriented Programming (AOP), JWT \\
+    \textbf{Messaging/Cache:} Apache Kafka, Redis \quad
+    \textbf{Databases:} Oracle, MySQL, PostgreSQL, MongoDB \\
+    \textbf{DevOps:} Docker, Kubernetes, CI/CD, Git, GitHub, Maven, Gradle \\
+    \textbf{Concepts:} OOP, Multithreading, Data Structures and Algorithms (DSA), System Design (HLD, LLD)
+  }}
+\end{itemize}
+
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Reliance Jio}{Dec 2023 -- Present}
+      {Software Development Engineer I (SDE I)}{Navi Mumbai, India}
+      \resumeItemListStart
+        \resumeItem{Designed \textbf{Java Spring Boot} and \textbf{Spring Data JPA} microservices for an Order Management System processing \textbf{1 million+} daily orders, integrating inventory and sales posting through \textbf{Apache Kafka} and \textbf{Oracle}.}
+        \resumeItem{Built reusable \textbf{Java/Spring Boot} libraries adopted across \textbf{7+} microservices, reducing duplicated implementation and accelerating feature delivery.}
+        \resumeItem{Improved \textbf{REST API} response time by \textbf{30\%} using \textbf{Redis} caching and SQL query tuning, and deployed services with \textbf{Docker}, \textbf{Kubernetes}, and \textbf{CI/CD} for \textbf{40,000} daily users.}
+        \resumeItem{Delivered omni-channel retail backend services covering inventory, payments, and delivery across \textbf{3} integrated workflows using REST APIs and Kafka-based communication between distributed services.}
+        \resumeItem{Reduced data synchronization time by \textbf{85\%} by redesigning a \textbf{Python} data migration utility, cutting manual operational effort.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {MakeMyTrip}{Jul 2021 -- Sep 2021}
+      {Software Engineering Intern}{Remote, India}
+      \resumeItemListStart
+        \resumeItem{Automated recurring Excel reporting with \textbf{Python}, Pandas, and OpenPyXL, and built web scraping utilities with Requests and Beautiful Soup for internal reporting.}
+        \resumeItem{Optimized \textbf{SQL} queries and data-processing workflows handling \textbf{millions of rows}, improving retrieval speed for automated reporting pipelines.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {Vercel Clone $|$ Java, Spring Boot, Redis, MySQL, Cloudflare R2}{\href{https://github.com/harsh0890/H-vercel}{github.com/harsh0890/H-vercel}}
+      \resumeItemListStart
+        \resumeItem{Built a deployment platform with \textbf{Spring Boot} workers and \textbf{Redis} queues to decouple builds from execution; stored artifacts in Cloudflare R2 and metadata in \textbf{MySQL}.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {Store Image Analyzer $|$ Python, FastAPI, OpenAI Vision API, Oracle}{}
+      \resumeItemListStart
+        \resumeItem{Developed an AI retail image analysis service using Vision Language Models to assess product availability, freshness, and pricing; exposed \textbf{REST APIs} with FastAPI and \textbf{Oracle} storage.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Guru Gobind Singh Indraprastha University (GGSIPU)}{Aug 2019 -- Aug 2023}
+      {Bachelor of Technology in Computer Science Engineering $|$ CGPA: 8.9/10}{New Delhi, India}
+  \resumeSubHeadingListEnd
+
+\section{Achievements}
+\begin{itemize}[leftmargin=0.0in, label={}]
+  \small{\item{
+    \textbf{LeetCode:} 400+ problems solved (\href{https://leetcode.com/u/harsh0890/}{leetcode.com/u/harsh0890}) \quad
+    \textbf{HackerRank:} 5-star Java, Python, Problem Solving \\
+    \textbf{Awards:} Debut Award at Reliance Jio for outstanding first-year contributions
+  }}
+\end{itemize}
+
+\end{document}
