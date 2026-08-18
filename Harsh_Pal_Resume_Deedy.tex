@@ -1,0 +1,148 @@
+%-------------------------
+% Harsh Pal — Software Engineer Resume
+% Single-column, recruiter-style (modeled on high-signal SDE resumes)
+% Compile: tectonic Harsh_Pal_Resume.tex
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage{times}
+\else
+  \usepackage{fontspec}
+  \setmainfont{Times New Roman}[
+    Ligatures=NoCommon,
+    Kerning=Off
+  ]
+\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-0.55in}
+\addtolength{\textheight}{1.15in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\setlist[itemize]{topsep=0pt, itemsep=2pt, parsep=0pt, partopsep=0pt}
+
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-1pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \textbf{#1} \hfill \textbf{\small #2} \\
+    \textit{\small #3} \hfill \textit{\small #4} \\[2pt]
+}
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \textbf{\small #1} \hfill \textbf{\small #2} \\[1pt]
+}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\begin{document}
+
+\begin{center}
+  {\Huge \textbf{Harsh Pal}} \\[4pt]
+  \small
+  \href{https://linkedin.com/in/harshpal01}{linkedin.com/in/harshpal01} $|$
+  \href{mailto:harshpal.0890@gmail.com}{harshpal.0890@gmail.com} $|$
+  +91-9650708321 $|$ +91-8850810454 $|$
+  \href{https://github.com/harsh0890}{github.com/harsh0890}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Guru Gobind Singh Indraprastha University (GGSIPU)}{Aug 2019 -- Aug 2023}
+      {Bachelor of Technology in Computer Science $|$ CGPA: 8.9/10}{}
+      \vspace{2pt}
+      {\small \textbf{Coursework:} Data Structures and Algorithms, Object-Oriented Programming, Databases, Operating Systems, Distributed Systems, System Design}
+  \resumeSubHeadingListEnd
+
+\section{Skills Summary}
+\begin{itemize}[leftmargin=0.0in, label={}]
+  \small{\item{
+    \textbf{Languages:} Java, Python, SQL, JavaScript \\
+    \textbf{Frameworks:} Spring Boot, Spring Security, Spring Data JPA, Hibernate, Flask \\
+    \textbf{Tools:} Docker, Kubernetes, Git, Maven, Oracle, MySQL, PostgreSQL, MongoDB, Redis, Postman \\
+    \textbf{Platforms:} Kafka, REST APIs, Microservices, JWT, CI/CD, Design Patterns, DSA \\
+    \textbf{Soft Skills:} Leadership, Mentoring, Cross-functional collaboration
+  }}
+\end{itemize}
+
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Reliance Jio}{Dec 2023 -- Present}
+      {Software Development Engineer I (Full-time)}{}
+      \resumeItemListStart
+        \resumeItem{Designed and optimized Java \textbf{Spring Boot} microservices for \textbf{JioMart Order Management} with \textbf{Kafka} and \textbf{Oracle}, supporting \textbf{1 million+} daily orders.}
+        \resumeItem{Developed \textbf{JioMart Pay} checkout, refund, and settlement REST APIs with Kafka-based payment-status events for order completion.}
+        \resumeItem{Reduced API response time by \textbf{30\%} using \textbf{Redis} caching and SQL tuning on services deployed with \textbf{Docker} and \textbf{Kubernetes}.}
+        \resumeItem{Built Python \textbf{Flask} services that automated retail operations across \textbf{500+} stores and rebuilt a data-migration utility, cutting sync time by \textbf{85\%} for \textbf{40,000} daily users secured with \textbf{JWT}.}
+        \resumeItem{Collaborated with cross-functional teams including \textbf{Fynd} to deliver smart trial room APIs integrated with JioMart backend services.}
+        \resumeItem{Mentored computer science students in \textbf{Java}, \textbf{DSA}, and \textbf{Spring Boot}, reviewing code and improving project delivery quality.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {MakeMyTrip}{Jul 2021 -- Sep 2021}
+      {Software Engineering Intern}{Remote}
+      \resumeItemListStart
+        \resumeItem{Automated recurring \textbf{Excel} reporting using \textbf{Python}, Pandas, and Openpyxl, reducing manual spreadsheet effort.}
+        \resumeItem{Built \textbf{2} web-scraping utilities with Requests and Beautiful Soup to collect web data into Excel for operations reporting.}
+        \resumeItem{Optimized \textbf{SQL} and Python pipelines processing \textbf{1 million+} rows of operational data for weekly reports.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {ForgeCMS $|$ Java, Spring Boot, Spring Security, MySQL}{Personal}
+      \resumeItemListStart
+        \resumeItem{Designed a role-based CMS with REST APIs for content publishing, media management, and draft-to-live workflows.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {Armani Cafe $|$ Java, Spring Boot, Redis, MySQL}{Personal}
+      \resumeItemListStart
+        \resumeItem{Delivered smart-ordering APIs for menu, cart, and kitchen tickets with Redis-backed order state.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {ForgeDeploy $|$ Java, Spring Boot, Redis, Cloudflare R2}{\href{https://github.com/harsh0890/H-vercel}{GitHub}}
+      \resumeItemListStart
+        \resumeItem{Engineered async workers and Redis queues that decoupled build requests from deployment and artifact storage.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Honors and Awards}
+\begin{itemize}[leftmargin=0.15in, itemsep=2pt, parsep=0pt]
+  \small{
+    \item Received the \textbf{Debut Award} at Reliance Jio for first-year contribution.
+    \item Mentored students in Java and DSA; \textbf{LeetCode} 1532 (400+ solved), \textbf{HackerRank} 5-Star Java and Python, \textbf{CodeChef} 1459 (3-Star).
+  }
+\end{itemize}
+
+\end{document}
