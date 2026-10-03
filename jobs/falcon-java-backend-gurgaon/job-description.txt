@@ -1,0 +1,29 @@
+Falcon — Java Backend Developer
+Location: Gurgaon (Hybrid) | Full-Time | 2–5 years
+
+Company: Falcon (falconfs.com) — Series-A cloud-native, AI-first banking technology
+and processing platform for banks, NBFCs, and PPIs (credit card, credit line on UPI,
+prepaid card, FDs, loans).
+
+Job Summary
+Java Backend Developer for microservice-based fintech/payments platforms.
+Integrate with banks, payment gateways, and third-party systems in a DevOps-driven
+environment.
+
+Must-haves
+- Java 8/17, Spring, Spring Boot, REST, Hibernate (preferred), JPA, JMS
+- MQ / JMS / queue management
+- MongoDB, PostgreSQL, Oracle, MySQL
+- Git
+- TDD; partner integrations (issuer processors, gateways, iOS/Android)
+- System design docs, flowcharts, use case diagrams
+
+Nice-to-haves
+- Payments / BFSI (credit cards, investments, insurance)
+- JUnit, Mockito, AssertJ
+- Agile/Scrum, clean and secure coding
+- Spring Cloud
+- ISO, SWIFT, XML, SOAP, Web Services, TCP
+- Open source
+
+Source date: Aug 2026
